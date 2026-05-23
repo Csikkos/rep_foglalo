@@ -1,0 +1,1 @@
+#Rep_foglaloEgyszerû repülõgép foglalási rendszer projekt.#Indítás Indítás main.py-vel történik.##Funkciók#FoglalásFoglalás elindítása, név rögzítése, járat kiválasztása, dátum kiválasztása#LemondásMeglévõ foglalások törlése#FoglalásokAktív foglalások ellenõrzése.#JáratokJáratlista ellenõrzése#KilépésAlkalmazásból való kilépés
